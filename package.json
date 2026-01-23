@@ -1,0 +1,23 @@
+{
+  "name": "text-eval",
+  "version": "0.1.0",
+  "description": "Comprehensive text evaluation framework for assessing quality, readability, and safety",
+  "scripts": {
+    "dev": "python -m http.server 8000 --directory public",
+    "test": "pytest tests/",
+    "format": "black src/ tests/"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Cercle-IA/text-eval.git"
+  },
+  "keywords": [
+    "text-analysis",
+    "readability",
+    "sentiment-analysis",
+    "bias-detection",
+    "ai-content"
+  ],
+  "author": "Cercle IA",
+  "license": "MIT"
+}
