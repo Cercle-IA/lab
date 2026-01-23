@@ -4,6 +4,20 @@ A comprehensive text evaluation framework for assessing quality, readability, co
 
 **Developed by [Cercle IA](https://cercle-ia.com)** - Developing pedagogical frameworks, tools, and methods for professional and responsible use of generative AI.
 
+## 🌐 Web Application
+
+Text Eval is available as a web application! Deploy to Vercel for instant access:
+
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/Cercle-IA/lab&project-name=text-eval&repository-name=text-eval)
+
+Or use it locally:
+```bash
+python -m http.server 8000 --directory public
+# Visit http://localhost:8000
+```
+
+See [README_DEPLOYMENT.md](README_DEPLOYMENT.md) for detailed deployment instructions.
+
 ## Features
 
 - **Readability Analysis**: Multiple established metrics including Flesch Reading Ease, Gunning Fog, SMOG Index, and more
