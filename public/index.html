@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Comprehensive text evaluation tool for analyzing readability, coherence, sentiment, and bias in both AI-generated and human-written content.">
+    <meta name="keywords" content="text analysis, readability, sentiment analysis, bias detection, AI content evaluation">
+    <title>Text Eval - Comprehensive Text Evaluation</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📝 Text Eval</h1>
+            <p class="subtitle">Comprehensive Text Quality Analysis</p>
+            <p class="byline">By <a href="https://cercle-ia.com" target="_blank">Cercle IA</a></p>
+        </header>
+
+        <main>
+            <div class="input-section">
+                <h2>Enter Text to Evaluate</h2>
+                <textarea
+                    id="textInput"
+                    placeholder="Paste or type your text here for comprehensive evaluation...&#10;&#10;The tool will analyze:&#10;• Readability (Flesch Reading Ease, Gunning Fog, etc.)&#10;• Coherence (lexical diversity, sentence flow)&#10;• Sentiment (polarity, emotional intensity)&#10;• Bias (gender bias, loaded language, stereotypes)"
+                    rows="10"
+                ></textarea>
+
+                <div class="options">
+                    <h3>Evaluation Metrics</h3>
+                    <div class="checkbox-group">
+                        <label>
+                            <input type="checkbox" id="enableReadability" checked>
+                            <span>Readability Analysis</span>
+                        </label>
+                        <label>
+                            <input type="checkbox" id="enableCoherence" checked>
+                            <span>Coherence Metrics</span>
+                        </label>
+                        <label>
+                            <input type="checkbox" id="enableSentiment" checked>
+                            <span>Sentiment Analysis</span>
+                        </label>
+                        <label>
+                            <input type="checkbox" id="enableBias" checked>
+                            <span>Bias Detection</span>
+                        </label>
+                    </div>
+                </div>
+
+                <button id="evaluateBtn" class="btn-primary">
+                    Evaluate Text
+                </button>
+
+                <div id="loadingIndicator" class="loading" style="display: none;">
+                    <div class="spinner"></div>
+                    <p>Analyzing text...</p>
+                </div>
+            </div>
+
+            <div id="resultsSection" class="results-section" style="display: none;">
+                <div class="results-header">
+                    <h2>Evaluation Results</h2>
+                    <button id="downloadBtn" class="btn-secondary">Download Report (JSON)</button>
+                </div>
+
+                <div id="warnings" class="warnings" style="display: none;"></div>
+
+                <div id="resultsContainer"></div>
+            </div>
+
+            <div class="examples-section">
+                <h2>Try an Example</h2>
+                <div class="example-buttons">
+                    <button class="btn-example" data-example="technical">Technical Writing</button>
+                    <button class="btn-example" data-example="marketing">Marketing Copy</button>
+                    <button class="btn-example" data-example="casual">Casual Blog Post</button>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>
+                Developed by <a href="https://cercle-ia.com" target="_blank">Cercle IA</a> -
+                Tools for professional and responsible use of generative AI
+            </p>
+            <p>
+                <a href="https://github.com/Cercle-IA/text-eval" target="_blank">GitHub</a> |
+                <a href="https://github.com/Cercle-IA/text-eval#readme" target="_blank">Documentation</a>
+            </p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
